@@ -1,6 +1,9 @@
 
 ![Senhor](https://github.com/turri21/MiSTer_QMTECH/assets/154733583/accf70c9-d7a4-4b33-9cea-8ef3c1d708be)
 
+# Raw binary files for Senhor FPGA board.
+![image](https://github.com/user-attachments/assets/d68bc8fa-f05c-4b33-9088-9814994d0155)
+
 **What is the Senhor board?**
 
 It is the first attempt of a MiSTer [(DE10-Nano)](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&No=1046) FPGA board clone by [QMTECH](https://qmtechchina.aliexpress.com/store/4486047) released in 2024.
@@ -12,7 +15,7 @@ Yes and no!
 
 The pins where the memory module is connected are shuffled, therefore a remapping is needed and every core using the SDRAM module should be resynthesized in order to work. Although, quite often just a remap is not enough to get a stable core and more changes need to be made in the verilog code. That's where the Senhor team takes over, to fill that gap and convert this wonderful board into a cheap alternative to MiSTer. 
 
-Hardware wise, except of the SDRAM memory modules designed for MiSTer, none of the existing MiSTer addons work on this board, since it has a different layout.
+Hardware wise, except of the SDRAM memory modules designed for MiSTer, none of the existing MiSTer addons works on this board, since it has a different layout.
 
 **Where can I buy it?**
 
@@ -26,7 +29,7 @@ Another upcoming MiSTer clone is about to be released by [Taki Udon](https://twi
 
 **I want to modify the cores on my own. Where are the sources?**
 
-You can find all the forked [sources](https://github.com/turri21?tab=repositories) having the CoreName_Senhor naming scheme. For example: Minimig-AGA_Senhor, N64_Senhor, Saturn_Senhor etc
+You can find all the forked [sources](https://github.com/turri21?tab=repositories&q=senhor&type=&language=&sort=) having the CoreName_Senhor naming scheme. For example: Minimig-AGA_Senhor, N64_Senhor, Saturn_Senhor etc
 
 **Are you related to QMTECH?**
 
@@ -55,3 +58,5 @@ Finally, you are going to need a Micro SD card of minimum 2 GB and a custom Linu
 Enjoy the ride!
 
 Join us on Telegram: https://t.me/+fmIT1ovaOGkwNDQ0
+
+
