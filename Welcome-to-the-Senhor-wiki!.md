@@ -1,9 +1,6 @@
 
 ![Senhor](https://github.com/turri21/MiSTer_QMTECH/assets/154733583/accf70c9-d7a4-4b33-9cea-8ef3c1d708be)
 
-# Raw binary files for Senhor FPGA board.
-![image](https://github.com/user-attachments/assets/d68bc8fa-f05c-4b33-9088-9814994d0155)
-
 **What is the Senhor board?**
 
 It is the first attempt of a MiSTer [(DE10-Nano)](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&No=1046) FPGA board clone by [QMTECH](https://qmtechchina.aliexpress.com/store/4486047) released in 2024.
